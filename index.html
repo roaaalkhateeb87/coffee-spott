@@ -9,6 +9,65 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <header>
+            <div class="top-nav">
+                <div class="brand">
+                    <span class="small-title">COFFEE</span>
+                    <div class="big-title">
+                        SP<i class="fa-solid fa-location-dot"></i>TT
+                    </div>
+                </div>
+
+                <div class="right-side">
+                    <div class="search-bar">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" placeholder="Search">
+                    </div>
+                    <a href="#" class="login-btn">Sign in</a>
+                    <a href="#" class="login-btn">Sign up</a>
+                    <div class="lang">
+                        <i class="fa-solid fa-globe"></i>
+                        <span>AR</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <button class="yellow-btn">Add your Cafe</button>
+                </div>
+
+                <button class="menu-btn" onclick="toggleMenu()">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+
+            <nav class="menu">
+                <ul>
+                    <li><a href="#" class="selected">Home</a></li>
+                    <li><a href="#">Café</a></li>
+                    <li><a href="#">Events and Offers</a></li>
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="overlay" onclick="toggleMenu()"></div>
+            <div class="side-menu" id="sideMenu">
+                <button class="close-btn" onclick="toggleMenu()">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+                <div class="side-search">
+                    <input type="text" placeholder="Search...">
+                </div>
+                <ul>
+                    <li><a href="#" class="selected">Home</a></li>
+                    <li><a href="#">Café</a></li>
+                    <li><a href="#">Events and Offers</a></li>
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Sign in</a></li>
+                    <li><a href="#">Sign up</a></li>
+                </ul>
+                <button class="yellow-btn">Add your Cafe</button>
+            </div>
+        </header>
 
     <div class="black-bar"></div>
 
@@ -152,6 +211,6 @@
             </div>
         </div>
     </footer>
-
+<script src="main.js"></script>
 </body>
 </html>
