@@ -243,6 +243,7 @@ body {
 .right {
     right: 25px;
 }
+
 .sections-area {
     background-color: #f7f7f7;
     color: #333;
@@ -388,8 +389,10 @@ body {
 
 .center-btn {
     text-align: center;
-    margin-top: 35px;}
-    .end-section {
+    margin-top: 35px;
+}
+
+.end-section {
     background-color: #ffffff;
     padding: 35px 20px;
     border-top: 1px solid #eeeeee;
@@ -472,6 +475,7 @@ body {
     border-radius: 3px;
     border-bottom: 3px solid #ffd100;
 }
+
 .menu-btn {
     display: none;
     background: none;
@@ -554,38 +558,6 @@ body {
 
 @media (max-width: 992px) {
     .main-page {
-        padding: 20px 30px 40px;
-    }
-
-    .top-nav {
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    .right-side {
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
-    .content {
-        flex-direction: column;
-        text-align: center;
-        gap: 30px;
-    }
-
-    .image-box {
-        width: 100%;
-        max-width: 400px;
-        height: 270px;
-    }
-
-    .text-box h1 {
-        font-size: 36px;
-    }
-}
-
-@media (max-width: 992px) {
-    .main-page {
         padding: 15px 25px 35px;
     }
 
@@ -647,109 +619,7 @@ body {
     .right {
         right: 10px;
     }
-}
 
-@media (max-width: 600px) {
-    .black-bar {
-        height: 25px;
-    }
-
-    .main-page {
-        min-height: calc(100vh - 25px);
-        padding: 12px 12px 25px;
-    }
-
-    .small-title {
-        font-size: 7px;
-        letter-spacing: 2px;
-    }
-
-    .big-title {
-        font-size: 16px;
-    }
-
-    .big-title i {
-        font-size: 11px;
-    }
-
-    .right-side {
-        gap: 6px;
-        font-size: 9px;
-    }
-
-    .search-bar {
-        width: 75px;
-        padding: 3px 8px;
-    }
-
-    .search-bar i {
-        font-size: 9px;
-        margin-right: 4px;
-    }
-
-    .search-bar input {
-        font-size: 9px;
-    }
-
-    .yellow-btn {
-        padding: 4px 9px;
-        font-size: 9px;
-    }
-
-    .menu {
-        margin-top: 10px;
-    }
-
-    .menu ul {
-        gap: 10px;
-    }
-
-    .menu ul li a {
-        font-size: 9.5px;
-    }
-
-    .content {
-        flex-direction: row;
-        gap: 14px;
-        padding: 20px 14px;
-    }
-
-    .image-box {
-        width: 45%;
-        height: 135px;
-        border-radius: 5px;
-    }
-
-    .text-box {
-        width: 55%;
-        text-align: left;
-    }
-
-    .text-box h1 {
-        font-size: 17px;
-        margin-bottom: 8px;
-    }
-
-    .text-box p {
-        font-size: 9px;
-        line-height: 1.4;
-        margin-bottom: 12px;
-    }
-
-    .arrow {
-        font-size: 16px;
-        top: 56%;
-    }
-
-    .left {
-        left: 4px;
-    }
-
-    .right {
-        right: 4px;
-    }
-}
-@media (max-width: 992px) {
     .sections-area {
         padding: 45px 35px;
     }
@@ -771,110 +641,6 @@ body {
     }
 }
 
-@media (max-width: 600px) {
-    .sections-area {
-        padding: 30px 22px;
-    }
-
-    .rating-section {
-        margin-bottom: 30px;
-    }
-
-    .rating-section h2,
-    .events-section h2 {
-        font-size: 16px;
-        margin-bottom: 14px;
-    }
-
-    .rating-cards {
-        gap: 8px;
-    }
-
-    .small-card {
-        height: 85px;
-        border-radius: 4px;
-    }
-
-    .side-arrow {
-        font-size: 14px;
-    }
-
-    .rating-wrapper .side-arrow:first-child {
-        left: -15px;
-    }
-
-    .rating-wrapper .side-arrow:last-child {
-        right: -15px;
-    }
-
-    .events-cards {
-        gap: 10px;
-    }
-
-    .offer-card {
-        width: 49%;
-        border-radius: 4px;
-    }
-
-    .offer-img {
-        height: 105px;
-    }
-
-    .price-tag {
-        padding: 3px 10px;
-        font-size: 10px;
-    }
-
-    .offer-info {
-        padding: 10px;
-    }
-
-    .offer-info h3 {
-        font-size: 12px;
-        margin-bottom: 5px;
-    }
-
-    .offer-info p {
-        font-size: 8.5px;
-        line-height: 1.4;
-    }
-
-    .center-btn {
-        margin-top: 20px;
-    }
-}
-@media (max-width: 600px) {
-    .end-section {
-        padding: 20px 15px;
-    }
-
-    .bottom-menu {
-        gap: 12px;
-        margin-bottom: 8px;
-    }
-
-    .bottom-menu a {
-        font-size: 10px;
-    }
-
-    .rights {
-        font-size: 9px;
-    }
-
-    .social-list {
-        gap: 12px;
-    }
-
-    .social-list a {
-        font-size: 13px;
-    }
-
-    .card-visa,
-    .card-knet {
-        font-size: 8px;
-        padding: 2px 5px;
-    }
-}
 @media (max-width: 600px) {
     .black-bar {
         height: 20px;
@@ -946,5 +712,107 @@ body {
 
     .right {
         right: 4px;
+    }
+
+    .sections-area {
+        padding: 30px 22px;
+    }
+
+    .rating-section {
+        margin-bottom: 30px;
+    }
+
+    .rating-section h2,
+    .events-section h2 {
+        font-size: 16px;
+        margin-bottom: 14px;
+    }
+
+    .rating-cards {
+        gap: 8px;
+    }
+
+    .small-card {
+        height: 85px;
+        border-radius: 4px;
+    }
+
+    .side-arrow {
+        font-size: 14px;
+    }
+
+    .rating-wrapper .side-arrow:first-child {
+        left: -15px;
+    }
+
+    .rating-wrapper .side-arrow:last-child {
+        right: -15px;
+    }
+
+    .events-cards {
+        gap: 10px;
+    }
+
+    .offer-card {
+        width: 49%;
+        border-radius: 4px;
+    }
+
+    .offer-img {
+        height: 105px;
+    }
+
+    .price-tag {
+        padding: 3px 10px;
+        font-size: 10px;
+    }
+
+    .offer-info {
+        padding: 10px;
+    }
+
+    .offer-info h3 {
+        font-size: 12px;
+        margin-bottom: 5px;
+    }
+
+    .offer-info p {
+        font-size: 8.5px;
+        line-height: 1.4;
+    }
+
+    .center-btn {
+        margin-top: 20px;
+    }
+
+    .end-section {
+        padding: 20px 15px;
+    }
+
+    .bottom-menu {
+        gap: 12px;
+        margin-bottom: 8px;
+    }
+
+    .bottom-menu a {
+        font-size: 10px;
+    }
+
+    .rights {
+        font-size: 9px;
+    }
+
+    .social-list {
+        gap: 12px;
+    }
+
+    .social-list a {
+        font-size: 13px;
+    }
+
+    .card-visa,
+    .card-knet {
+        font-size: 8px;
+        padding: 2px 5px;
     }
 }
