@@ -7,9 +7,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <div class="black-bar"></div>
-
+<body id="top">
     <div class="main-page">
         <header>
             <div class="top-nav">
@@ -22,109 +20,111 @@
 
                 <div class="right-side">
                     <div class="search-bar">
-                        <i class="fa-solid fa-magnifying-glass"></i>
-                        <input type="text" placeholder="Search">
+                        <label for="header-search" class="sr-only">Search</label>
+                        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                        <input id="header-search" type="text" placeholder="Search">
                     </div>
-                    <a href="#" class="login-btn">Sign in</a>
-                    <a href="#" class="login-btn">Sign up</a>
+                    <a href="#top" class="login-btn">Sign in</a>
+                    <a href="#top" class="login-btn">Sign up</a>
                     <div class="lang">
-                        <i class="fa-solid fa-globe"></i>
+                        <i class="fa-solid fa-globe" aria-hidden="true"></i>
                         <span>AR</span>
-                        <i class="fa-solid fa-chevron-down"></i>
+                        <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
                     </div>
-                    <button class="yellow-btn">Add your Cafe</button>
+                    <button type="button" class="yellow-btn">Add your Cafe</button>
                 </div>
 
-                <button class="menu-btn" onclick="toggleMenu()">
-                    <i class="fa-solid fa-bars"></i>
+                <button type="button" class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="sideMenu" onclick="toggleMenu()">
+                    <i class="fa-solid fa-bars" aria-hidden="true"></i>
                 </button>
             </div>
 
-            <nav class="menu">
+            <nav class="menu" aria-label="Main navigation">
                 <ul>
-                    <li><a href="index.html" class="selected">Home</a></li>
-                    <li><a href="index.html#cafe">Café</a></li>
-                    <li><a href="index.html#events">Events and Offers</a></li>
-                    <li><a href="index.html#about">About us</a></li>
-                    <li><a href="index.html#contact">Contact Us</a></li>
+                    <li><a href="#top" class="selected">Home</a></li>
+                    <li><a href="#cafe">Café</a></li>
+                    <li><a href="#events">Events and Offers</a></li>
+                    <li><a href="#about">About us</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
                 </ul>
             </nav>
 
             <div class="overlay" onclick="toggleMenu()"></div>
-            <div class="side-menu" id="sideMenu">
-                <button class="close-btn" onclick="toggleMenu()">
-                    <i class="fa-solid fa-xmark"></i>
+            <aside class="side-menu" id="sideMenu" aria-label="Mobile menu" inert>
+                <button type="button" class="close-btn" aria-label="Close menu" onclick="toggleMenu()">
+                    <i class="fa-solid fa-xmark" aria-hidden="true"></i>
                 </button>
                 <div class="side-search">
-                    <input type="text" placeholder="Search...">
+                    <label for="side-search-input" class="sr-only">Search cafes</label>
+                    <input id="side-search-input" type="text" placeholder="Search...">
                 </div>
                 <ul>
-                    <li><a href="#" class="selected">Home</a></li>
-                    <li><a href="#">Café</a></li>
-                    <li><a href="#">Events and Offers</a></li>
-                    <li><a href="#">About us</a></li>
-                    <li><a href="#">Contact Us</a></li>
-                    <li><a href="#">Sign in</a></li>
-                    <li><a href="#">Sign up</a></li>
+                    <li><a href="#top" class="selected">Home</a></li>
+                    <li><a href="#cafe">Café</a></li>
+                    <li><a href="#events">Events and Offers</a></li>
+                    <li><a href="#about">About us</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                    <li><a href="#top">Sign in</a></li>
+                    <li><a href="#top">Sign up</a></li>
                 </ul>
-                <button class="yellow-btn">Add your Cafe</button>
-            </div>
+                <button type="button" class="yellow-btn">Add your Cafe</button>
+            </aside>
         </header>
 
-        <button class="arrow left"><i class="fa-solid fa-chevron-left"></i></button>
-        <button class="arrow right"><i class="fa-solid fa-chevron-right"></i></button>
+        <button type="button" class="hero-arrow hero-arrow-left" aria-label="Previous slide"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+        <button type="button" class="hero-arrow hero-arrow-right" aria-label="Next slide"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
 
-        <div class="content">
+        <div class="content" id="about">
             <div class="image-box">
-                <img src="image/coffe.jpg" alt="Coffee">
+                <img src="image/coffe.jpg" alt="Coffee cup on wooden table">
             </div>
 
             <div class="text-box">
-                <h1>Best coffe with<br>best price</h1>
+                <h1>Best coffee with<br>best price</h1>
                 <p>
-                    There are many variations of passages of Lorem Ipsum available, 
-                    but the majority have suffered alteration in someform, by injected humour.
+                    There are many variations of passages of Lorem Ipsum available,
+                    but the majority have suffered alteration in some form, by injected humour.
                 </p>
-                <button class="yellow-btn">View All Café</button>
+                <button type="button" class="yellow-btn">View All Café</button>
             </div>
         </div>
     </div>
 
     <section class="sections-area">
-        <div class="container">
-            <div class="rating-section">
-                <h2>Most Rating</h2>
+        <div class="page-wrap">
+            <div class="rating-section" id="cafe">
+                <h2>Top Rated</h2>
                 <div class="rating-wrapper">
-                    <button class="side-arrow"><i class="fa-solid fa-chevron-left"></i></button>
-                    
+                    <button type="button" class="side-arrow" aria-label="Previous rated cafes"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+
                     <div class="rating-cards">
                         <div class="small-card">
-                            <img src="image/coffe1.jpg" alt="Coffee 1">
+                            <img src="image/coffe1.jpg" alt="Espresso cup">
                         </div>
                         <div class="small-card">
-                            <img src="image/coffe2.jpg" alt="Coffee 2">
+                            <img src="image/coffe2.jpg" alt="Latte art cup">
                         </div>
                         <div class="small-card">
-                            <img src="image/coffe5.jpg" alt="Coffee 3">
+                            <img src="image/coffe5.jpg" alt="Cappuccino cup">
                         </div>
                     </div>
 
-                    <button class="side-arrow"><i class="fa-solid fa-chevron-right"></i></button>
+                    <button type="button" class="side-arrow" aria-label="Next rated cafes"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
                 </div>
             </div>
 
-            <div class="events-section">
+            <div class="events-section" id="events">
                 <h2>Events and Offers</h2>
                 <div class="events-cards">
                     <div class="offer-card">
                         <div class="offer-img">
-                            <img src="image/icscoffe.jpg" alt="Offer 1">
+                            <img src="image/icscoffe.jpg" alt="Iced coffee latte">
                             <span class="price-tag">$14.99</span>
                         </div>
                         <div class="offer-info">
                             <h3>Perfect Coffee Latte</h3>
                             <p>
-                                There are many variations of passages of Lorem Ipsum available, 
+                                There are many variations of passages of Lorem Ipsum available,
                                 but the majority have suffered alteration in some form, by injected humour.
                             </p>
                         </div>
@@ -132,13 +132,13 @@
 
                     <div class="offer-card">
                         <div class="offer-img">
-                            <img src="image/ics.jpg" alt="Offer 2">
+                            <img src="image/ics.jpg" alt="Cold brew coffee">
                             <span class="price-tag">$14.99</span>
                         </div>
                         <div class="offer-info">
                             <h3>Perfect Coffee Latte</h3>
                             <p>
-                                There are many variations of passages of Lorem Ipsum available, 
+                                There are many variations of passages of Lorem Ipsum available,
                                 but the majority have suffered alteration in some form, by injected humour.
                             </p>
                         </div>
@@ -146,28 +146,28 @@
                 </div>
 
                 <div class="center-btn">
-                    <button class="yellow-btn">View more</button>
+                    <button type="button" class="yellow-btn">View more</button>
                 </div>
             </div>
         </div>
     </section>
 
-    <footer class="end-section">
+    <footer class="end-section" id="contact">
         <div class="end-wrap">
-            <div class="left-part">
+            <div class="end-left">
                 <div class="bottom-menu">
-                    <a href="#">Terms and Condition</a>
-                    <a href="#">Contact details</a>
-                    <a href="#">Privacy policy</a>
+                    <a href="#contact">Terms and Condition</a>
+                    <a href="#contact">Contact details</a>
+                    <a href="#contact">Privacy policy</a>
                 </div>
-                <p class="rights">© 2017 Coffe Spott. All rights reserved.</p>
+                <p class="rights">© 2017 Coffee Spott. All rights reserved.</p>
             </div>
 
-            <div class="right-part">
+            <div class="end-right">
                 <div class="social-list">
-                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
-                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#contact" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+                    <a href="#contact" aria-label="Twitter"><i class="fa-brands fa-twitter" aria-hidden="true"></i></a>
+                    <a href="#contact" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
                 </div>
                 <div class="cards-list">
                     <span class="card-visa">VISA</span>
